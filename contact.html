@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز لافندر للعناية بالبشرة | تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="java.js"></script>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">مركز لافندر</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html" class="active">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="contact-section">
+            <h1>تواصل معنا واحجزي موعدك</h1>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>معلومات المركز</h2>
+                    <p><strong>العنوان:</strong> الحلة - شارع 40 - مجاور صيدلية النور</p>
+                    <p><strong>رقم الهاتف:</strong> 07801234567</p>
+                    <p><strong>البريد الإلكتروني:</strong> info@lavender-care.com</p>
+                </div>
+
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">الاسم الكامل:</label>
+                        <input type="text" id="name" name="name" placeholder="أدخلي اسمك هنا">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني:</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">الموضوع / نوع الجلسة:</label>
+                        <input type="text" id="subject" name="subject" placeholder="مثال: حجز تنظيف بشرة">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">الرسالة:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="اكتبي تفاصيل استفسارك..."></textarea>
+                    </div>
+<div class="form-group">
+    <label for="phone">رقم الهاتف:</label>
+    <input type="tel" id="phone" name="phone"
+    placeholder="أدخلي رقم الهاتف" required>
+</div>
+
+<div class="form-group">
+    <label for="date">تاريخ الحجز:</label>
+    <input type="date" id="date" name="date" required>
+</div>
+
+<div class="form-group">
+    <label>رقم الحجز:</label>
+    <p id="booking-number">يظهر بعد تأكيد الحجز</p>
+</div>
+                    <button type="submit" class="btn">إرسال الرسالة</button>
+                    <p id="formMessage" class="status-msg"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 مركز لافندر للعناية بالبشرة</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
